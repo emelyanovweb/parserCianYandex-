@@ -3,7 +3,7 @@
 require_once 'TelegramBot.php';
 require_once 'CianParser.php';
 
-$token = '7944596761:AAEgDMH7uoW2k3TXdJAtYSBSnocoNmwxoDw';
+$token = '';
 
 // Логируем запуск
 file_put_contents('cron_log.txt', date('Y-m-d H:i:s') . " - Запуск проверки новых объявлений\n", FILE_APPEND);
